@@ -10,7 +10,7 @@
  * may be removed without breaking old passphrases, which are compared as text, never
  * against the list. The values were taken over from ControlFreak on 2026-10-25.
  */
-/** The family's five languages: Swedish, English, Norwegian bokmål, Finnish, Czech. */
-export type ShareLang = "sv" | "en" | "no" | "fi" | "cs";
+/** The family's six languages: Swedish, English, Norwegian bokmål, Finnish, Czech, French. */
+export type ShareLang = "sv" | "en" | "no" | "fi" | "cs" | "fr";
 /** The words of a language, in alphabetical order. */
 export declare function shareWords(lang: ShareLang): readonly string[];
