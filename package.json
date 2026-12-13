@@ -1,6 +1,6 @@
 {
   "name": "controlfreak-cloud",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "What the ControlFreak family's apps share for Lovable Cloud (Supabase): the sign-in for invited users, the fetch with the app's key, and the encryption and four-word passphrases behind sharing by link.",
   "license": "MIT",
   "author": "Henrik Flordal",

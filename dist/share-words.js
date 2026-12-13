@@ -113,6 +113,25 @@ const WORDS = {
         "vlna vnuk voda vosa vosk vrch vtip vést víko víla víra vítr vůle země zima znát zrno " +
         "zrát zvon zvuk úhoř útes úzký čilý číst řada řeka říct šedý šerý šest šnek štít švec " +
         "šála žena žito živý žleb žula žába",
+    // franska, 284 ord
+    fr: "abri aide aigu aile aire ange anse août arme auto avis baie bain banc beau bien " +
+        "bise bleu bloc bois bond bord bouc boue bout boxe bras brin brun buis buse cage " +
+        "cale camp cane cape cave cerf chat chef chou ciel cinq cire clan clef clou club " +
+        "code coin coup cour cric crin cube cuir cure cuve cône côte dame dard date demi " +
+        "dent deux dire dock dose doux drap dune défi dôme face faim fait faon fard fier " +
+        "file film fils fini flan flot flou foie foin fois fond fort four fête gala gant " +
+        "gare gaze gens golf gong goût gril gris grue gîte haie halo haut hier houx huit " +
+        "hâte hôte idée iris jade jazz joli joue jour juge juin jupe jury kilo kiwi képi " +
+        "lacs lait lame lard lave lent lien lieu lime lion lire loge loin long loto loup " +
+        "luge lune luth lynx mage main mare mars maïs menu midi miel mine mini mite mode " +
+        "mois moka mont mule muse nage neuf noce noir noix nord note nuit ogre onde onyx " +
+        "onze opus oral orge orme ours ouïe page pain pair paon papa parc pavé pays peau " +
+        "pied pieu pile pion pipe plat pneu pois pont porc port pose pouf prix prof puce " +
+        "puma pâte pôle quai quiz raie rail rame rang rare rive robe rond rose roue ruse " +
+        "rôti sage sari sauf saut seau sens sept site soie soin soir soja sole solo sort " +
+        "tact talc tard taux taxi test thon thym tige toge toit tome tour tram trio troc " +
+        "trou tuba tube tôle urne vase veau vent vers vert vide vite voie voir voix volt " +
+        "vrai vélo yeux yoga zinc zone zéro écho élan épée état étau",
 };
 /** The words of a language, in alphabetical order. */
 export function shareWords(lang) {

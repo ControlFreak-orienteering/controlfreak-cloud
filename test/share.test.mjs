@@ -21,7 +21,7 @@ import {
   ShareCryptoError,
 } from "../dist/index.js";
 
-const LANGS = ["sv", "en", "no", "fi", "cs"];
+const LANGS = ["sv", "en", "no", "fi", "cs", "fr"];
 
 test("a share key is 43 base64url characters and seals and opens bytes", async () => {
   const key = newShareKey();
